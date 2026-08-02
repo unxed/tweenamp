@@ -1,11 +1,7 @@
 github.com/coregx/signals v0.1.0 h1:ek6icAtUwjZKUO8K4OaYQn7Wftl+v03DHe1iePzkOsI=
 github.com/coregx/signals v0.1.0/go.mod h1:ZTFOeupJF6b73QmxLcDqbB0V2f0TWnCyVkQlA+gMIm4=
-github.com/ebitengine/oto/v3 v3.4.0 h1:br0PgASsEWaoWn38b2Goe7m1GKFYfNgnsjSd5Gg+/bQ=
-github.com/ebitengine/oto/v3 v3.4.0/go.mod h1:IOleLVD0m+CMak3mRVwsYY8vTctQgOM0iiL6S7Ar7eI=
 github.com/ebitengine/oto/v3 v3.5.0-alpha.6 h1:pcfNfo6yfTFYkqvNdsMx+Ndp1M1dEA4kMPK2j3c7Izs=
 github.com/ebitengine/oto/v3 v3.5.0-alpha.6/go.mod h1:ZRW/Nk5tB63/UZnEHzE+78n5VChHOjy2eHMUqan56Cc=
-github.com/ebitengine/purego v0.9.0 h1:mh0zpKBIXDceC63hpvPuGLiJ8ZAa3DfrFTudmfi8A4k=
-github.com/ebitengine/purego v0.9.0/go.mod h1:iIjxzd6CiRiOG0UyXP+V1+jWqUXVjPKLAI0mRfJZTmQ=
 github.com/ebitengine/purego v0.10.0 h1:QIw4xfpWT6GWTzaW5XEKy3HXoqrJGx1ijYHzTF0/ISU=
 github.com/ebitengine/purego v0.10.0/go.mod h1:iIjxzd6CiRiOG0UyXP+V1+jWqUXVjPKLAI0mRfJZTmQ=
 github.com/go-text/typesetting v0.3.4 h1:YYurUOtEb9kGSOz4uE3k4OpBGsp1dDL8+fjCeaFamAU=
